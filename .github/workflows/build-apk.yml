@@ -6,8 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o SaeedMaghlaj-Android.zip
-
+      - run: unzip -o SaeedMaghlaj-v3.zip
       - run: git clone --depth 1 https://github.com/ggml-org/llama.cpp.git OfflineAI-Android/app/src/main/cpp/third_party/llama.cpp
       - uses: actions/setup-java@v4
         with:
